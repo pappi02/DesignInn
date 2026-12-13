@@ -1,6 +1,6 @@
 # Runtime dependencies for the DesignInn Django API.
 # (Previously a full `pip freeze` that included Jupyter tooling the app never imports.)
-Django==6.0.10
+Django==6.0.11
 djangorestframework==3.18.3
 django-filter==25.2
 django-cors-headers==4.9.0
